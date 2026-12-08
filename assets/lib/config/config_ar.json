@@ -440,6 +440,7 @@
   "overrideTranslation": {
     "@@locale": "ar",
     "copyright": "حقوق الطبع والنشر © 2024 Inspireui Ltd. جميع الحقوق محفوظة.",
-    "noFavoritesYet": "قائمة رغباتي فارغة"
+    "noFavoritesYet": "قائمة رغباتي فارغة",
+    "emptyWishlist": "قائمة رغباتي فارغة"
   }
 }
