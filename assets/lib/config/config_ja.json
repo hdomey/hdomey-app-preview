@@ -257,12 +257,12 @@
       "useLogo": true,
       "alwaysShowUponOpen": true
     },
-    "AboutUS": "https://inspireui.com/product/",
-    "Privacy": "https://inspireui.com/privacy/",
-    "FAQ": "https://products.inspireui.com/have-a-question/",
-    "News": "https://products.inspireui.com/",
-    "Support": "https://support.inspireui.com/",
-    "DownloadApp": "https://fluxstore.app/",
+    "AboutUS": "https://hdomey.com/about/",
+    "Privacy": "https://hdomey.com/privacy-policy-2/",
+    "FAQ": "https://hdomey.com/contact-us/",
+    "News": "https://hdomey.com/",
+    "Support": "https://hdomey.com/contact-us/",
+    "DownloadApp": "https://hdomey.com/",
     "SmartEngagementBanner": {
       "popup": {
         "enable": false,
@@ -400,7 +400,7 @@
     "ジャージー",
     "パーカー"
   ],
-  "PrivacyPoliciesPageUrlOrId": "https://inspireui.com/privacy/",
+  "PrivacyPoliciesPageUrlOrId": "https://hdomey.com/privacy-policy-2/",
   "MetaSeo": {
     "app": {
       "excludes": [
